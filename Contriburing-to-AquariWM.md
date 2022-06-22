@@ -1,0 +1,1 @@
+https://github.com/AquariWM/aquariwm/blob/main/CONTRIBUTING.md
